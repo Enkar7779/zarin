@@ -1,0 +1,6 @@
+{
+  "name": "زرین‌فیت",
+  "description": "برنامه بدنسازی و رژیم غذایی اختصاصی با نمودار پیشرفت، تایمر استراحت صوتی و آموزش تصویری حرکات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
